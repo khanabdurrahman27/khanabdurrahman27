@@ -5,13 +5,13 @@
 
 <h1 align="center">I am Abdur Rahman Khan</h1>
 
-<h3 align="center">Software Engineering Student</h3>
+<h3 align="center">Software Developer</h3>
 
 ---
 
 - 👋 Hi..!! I'm Abdur Rahman Khan..
-- 🔭 I’m currently learning Software Engineering..
-- 🌱 My Tech stacks includes JavaScript, Mysql, ReactJs, C++..
+- 🔭 I’m currently Working as a Software Developer..
+- 🌱 My Tech stacks includes C#, .Net Core, WebApi, JavaScript, Mysql, ReactJs..
 - 📫 You can reach me at khanabdurrahman271@gmail.com
 
   <center><p align="left"> <img src="https://komarev.com/ghpvc/?username=khanabdurrahman27&label=Profile%20views&color=0e75b6&style=flat" alt="khanabdurrahman27" /> </p></center>
