@@ -1,112 +1,145 @@
 
-<p align="left">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello!&height=100&section=header"/>
+<!-- ===================== HEADER ===================== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Abdur%20Rahman%20Khan&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20.NET%20Backend%20Developer&descAlignY=58&descSize=16" width="100%" />
 </p>
 
-<h1 align="center">I am Abdur Rahman Khan</h1>
+<h1 align="center">Hi 👋, I'm Abdur Rahman Khan</h1>
 
-<h3 align="center">Software Developer</h3>
+<h3 align="center">
+  Software Developer | .NET Backend Developer
+</h3>
+
+<p align="center">
+  <a href="https://github.com/khanabdurrahman27">
+    <img src="https://komarev.com/ghpvc/?username=khanabdurrahman27&label=Profile%20Views&color=667eea&style=for-the-badge" />
+  </a>
+</p>
 
 ---
 
-- 👋 Hi..!! I'm Abdur Rahman Khan..
-- 🔭 I’m currently Working as a Software Developer..
-- 🌱 My Tech stacks includes C#, .Net Core, WebApi, JavaScript, Mysql, ReactJs..
-- 📫 You can reach me at khanabdurrahman271@gmail.com
+<!-- ===================== ABOUT ME ===================== -->
 
-  <center><p align="left"> <img src="https://komarev.com/ghpvc/?username=khanabdurrahman27&label=Profile%20views&color=0e75b6&style=flat" alt="khanabdurrahman27" /> </p></center>
+## 🚀 About Me
+
+- 👨‍💻 I'm currently working as a **Software Developer**.
+- 💻 I specialize in **C#, ASP.NET Core, Web API and SQL Server**.
+- 🏭 I have experience working with **WMS, E-commerce and Manufacturing Systems**.
+- 🔐 Interested in REST APIs, JWT Authentication and Backend Development.
+- 🌱 Continuously learning new technologies and improving my coding skills.
+- 🎯 My goal is to build scalable, secure and efficient backend applications.
+- 📫 Reach me at: **khanabdurrahman271@gmail.com**
 
 ---
 
-<h2> 🚀 &nbsp;My Favourite Languages & Tools</h2>
-<p align="left">
+<!-- ===================== TECH STACK ===================== -->
 
-  <table>
-  <tr>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="[[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS25oYJlp2wL_GAT2FOKBaOlCt1fbn56-hXDg&s](https://iconscout.com/icons/csharp)](https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/csharp.svg)" alt="icon" width="61" height="63" />
-      </a>
-      <br>C#
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="65" height="65" />
-      <br>C++
-    </td>
-       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" width="65" height="65" alt="GitHub" />
-      <br>Github
-    </td>
-     <td align="center" width="96">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45" />
-      <br>MySQL
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
-      <br>HTML
-    </td></tr>
-    <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="css" />
-      <br>CSS
-      </td>
-   <td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="45" height="45"/>   
-      <br>Figma
-      </td>
-      </td>
-        <td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="45" height="45"/>
-      <br>VS Code
-    </td>
-     <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
-      <br>Linux
-    </td>
-    <td align="center" width="96">
-<img src="https://www.w3schools.com/whatis/img_js.png" alt="javascript" width="40" height="40"/>
-      <br>JavaScript
-    </td>
-   <td align="center" width="96">
-<img src="https://pbs.twimg.com/profile_images/1785867863191932928/EpOqfO6d_400x400.png" alt="react" width="40" height="40"/>
-      <br>React
-    </td>
-  </tr>
- <tr>
- </tr>
-</table>
+## 🛠️ Tech Stack & Tools
 
-</p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=khanabdurrahman27" alt="khanabdurrahman" /></a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=khanabdurrahman27&show_icons=true&locale=en&layout=compact" alt="khanabdurrahman" /></p>
-
-
-
+### Backend Development
 
 <p align="left">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" />
+  <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
+### Frontend Development
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,angular" />
+</p>
 
+### Database & Tools
 
-<!--
-**khanabdurrahman27/khanabdurrahman27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,linux" />
+</p>
 
-Here are some ideas to get you started:
+### Core Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JWT%20Authentication-black?style=for-the-badge&logo=jsonwebtokens" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+</p>
+
+---
+
+<!-- ===================== PROJECTS ===================== -->
+
+## 💻 Featured Projects
+
+### 🎬 Netflix GPT
+- Developed a movie recommendation application using React.
+- Integrated TMDB API for movie data and trailers.
+- Implemented Firebase Authentication.
+- Used Redux Toolkit for state management.
+
+### 🛒 E-commerce Application
+- Developed an e-commerce application using React.
+- Implemented product listing, filtering and cart functionality.
+- Integrated payment gateway functionality.
+- Worked with authentication and API integration.
+
+### 🏭 Warehouse Management System
+- Worked on backend workflows for inventory and warehouse operations.
+- Developed and maintained APIs using C# and .NET.
+- Worked with SQL queries, stored procedures and database operations.
+- Worked on system integrations and troubleshooting.
+
+---
+
+<!-- ===================== GITHUB STATS ===================== -->
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=khanabdurrahman27&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khanabdurrahman27&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=khanabdurrahman27&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<!-- ===================== TROPHIES ===================== -->
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=khanabdurrahman27&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+</p>
+
+---
+
+<!-- ===================== CONNECT ===================== -->
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="mailto:khanabdurrahman271@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/khanabdurrahman27">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">
+  💡 "Code. Learn. Build. Repeat."
+</h3>
+
+<p align="center">
+  Thanks for visiting my profile! 😊
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=100&section=footer" width="100%" />
+</p>
