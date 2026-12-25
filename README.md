@@ -25,7 +25,7 @@
   <tr>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS25oYJlp2wL_GAT2FOKBaOlCt1fbn56-hXDg&s](https://iconscout.com/icons/csharp)" alt="icon" width="61" height="63" />
+        <img src="[[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS25oYJlp2wL_GAT2FOKBaOlCt1fbn56-hXDg&s](https://iconscout.com/icons/csharp)](https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/csharp.svg)" alt="icon" width="61" height="63" />
       </a>
       <br>C#
     </td>
